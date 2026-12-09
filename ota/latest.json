@@ -1,31 +1,22 @@
 {
-  "version": "0.0.270",
-  "pubDate": "2026-12-08T03:10:47+08:00",
-  "notes": "DK-Agent 0.0.270 Release 发布",
+  "version": "0.2.36",
+  "pubDate": "2026-12-09T11:24:10+08:00",
+  "notes": "DK-Agent 0.2.36 Release 发布",
   "files": {
     "darwin-arm64": {
-      "sha256": "4edfc299d6b30866721f435a03b5e306b258678c9270437bb4d947731ee02150"
+      "sha256": "fbbe3794436b1a2fffe7f23a7ad29b05574af5972d5af2a4c9b2702b1fcd06c0"
     },
     "darwin-x64": {
-      "sha256": "6c292f0a43871b2c660bb64945ec74e05a90432116d30ebde0927daed002af68"
+      "sha256": "9c260dde85e9b0f02aa2edd3ed429058492ea52c78c1ddcd0bb6898cfc1c6fd7"
     },
     "win32-x64": {
-      "sha256": "7dfd76371ee9d590da455660c4f1413d3dee0bfc54d4f31d200e0452c963a7f6"
-    },
-    "win32-arm64": {
-      "sha256": "df366ac4cfbe4cdcb43e7f0ff10bdc82e6a7e9a091c97a391f11a59f4c9a96a9"
+      "sha256": "e3483fff2c931861b17173cc02bd9f3ff133100884a7b45ccdb5d9229097ce1f"
     },
     "linux-x64": {
-      "sha256": "c8e42f144230711a4e3f9f8eac2a7c7da11bdc2c8623f38552aa46dc0813cc65"
-    },
-    "linux-arm64": {
-      "sha256": "b324df253bcb1627d95d828a2a26fcab0aa0d0d893c8ae3281f3b4d662aa12b7"
+      "sha256": "b88e2fe34699c10b7ac41dfff97436dc1dc7c1c0bf0229e2f1cfe329cfcdb983"
     },
     "linux-rpm": {
-      "sha256": "63e4159e1d0ae6a6c608395d1a0c52c927781aa786b5e834d9e200c523df411e"
-    },
-    "linux-arm64-rpm": {
-      "sha256": "d5d1ed14e8e30ec50b7f9f18f1f57e4ba0ccc9c390494c4e5007e0ccfb09f561"
+      "sha256": "3d5b78e69fa1f80aade299e39723e78232a5212d598afcca1f303991fa7cf021"
     }
   }
 }
